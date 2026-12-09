@@ -31,3 +31,8 @@ O arquivo `Dashboard_CAT.pbix` está disponível neste repositório e pode ser b
 - Power Query
 - DAX
 
+<img width="1463" height="822" alt="image" src="https://github.com/user-attachments/assets/c9db5794-f89c-486e-bf01-e340619a5f40" />
+<img width="1474" height="818" alt="image" src="https://github.com/user-attachments/assets/f3866817-2cc4-4c1d-b963-7e7528bf6d36" />
+
+
+
